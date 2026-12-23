@@ -1,0 +1,533 @@
+# OLOUKIK DUNGEON: all dialogue so far
+
+Compiled from the game files. Italics are what you see a character do, quotes are what they say.
+
+## 1. The Host (the red boss after each death)
+
+**Short taunts**, used at any death with no story beat (picked at random):
+
+- “Back so soon? You always are.”
+- “Same place. Same ending. Funny, that.”
+- “Count them, if you like. I do.”
+- “This is where I find you. Every time.”
+
+**Story beats**, by number of deaths (each bullet is one dialogue panel):
+
+**Death 3**
+
+- “Three deaths, and you have not asked where you are.”
+- “They never do, at first. It is rather sweet.”
+
+**Death 5**
+
+- “You are not from here, you know. Somewhere loud and crowded, full of small glowing windows.”
+- “I kept the memory of it. The rest of you, I am curious about.”
+
+**Death 7**
+
+- “The others are not my enemies. They are my guests, some of them for centuries.”
+- “Go and see them between runs. They will not bite. Mostly.”
+
+**Death 10**
+
+- “Ten times. Did you really think this was luck?”
+- “I am the one who put you in this loop. And I am not letting you out.”
+
+**Death 13**
+
+- “You want to know why. Everyone does, in the end.”
+- “I was bored. There. Be disappointed. Most are.”
+
+**Death 16**
+
+- “Worlds beyond counting, and every story in them ended before I saw what came next.”
+- “So I took a few I liked and put them in one room. The walls call me Oloukik.”
+
+**Death 20**
+
+- “I expected knives. Betrayal. A little theatre.”
+- “Instead they cook for each other. I have never been so confused, or so entertained.”
+
+**Death 25**
+
+- “Do you know what surprises me? Every run, you go and talk to them.”
+- “I did not write that into the experiment.”
+
+**Death 30**
+
+- “There is a way out, and it is not through me.”
+- “Learn all of their names, all of their pasts. The door opens for people who know each other.”
+
+## 2. The ending (all bonds full)
+
+1. “Every one of them. Their names, their worlds, what they were afraid of.”
+2. “I did not plan for that. I planned for knives.”
+3. “I brought you here because I was bored. I find that I am not, any more.”
+4. “That is a strange thing to feel, after all this time.”
+5. “I told you I would not let you out. I have changed my mind. It is permitted. I make the rules.”
+6. “Your world is where you left it. Not a minute has passed there.”
+7. “Go home. Live it one more time. Properly.”
+8. “The others? They have each other now. That was the whole experiment.”
+9. “Farewell. Give the small glowing windows my regards.”
+
+Final card: **Farewell**. You went home. / The dungeon is quiet now.
+
+## 3. Hub scenes
+
+### Pixis Ol
+
+Personality in a negotiation: restless. Perk: ATK.
+
+**Bond rank 1**
+
+- *Pixis Ol is mid-stretch, wincing, and waves without looking.* “Oh, it's you! Don't mind the burns. I just lost a race to a wall.”
+- “Third time today. The wall keeps winning. Sit, tell me you did better.”
+
+**Bond rank 2**
+
+- *Pixis Ol pats a battered satchel, then stops patting it.* “Courier. Fastest in the Nine Skies. Ask anyone. Everyone did.”
+- “There's a letter in here. Sealed. Don't ask who it's for. Ask me next time.”
+
+**Bond rank 3**
+
+- *Pixis Ol laughs a beat too long.* “I was mid-flight when the sky folded. Like paper. Just folded.”
+- “Then red light and the Host, smiling. His smile never moves between runs. Notice that?”
+- “Something's off about this place. Besides me, I mean. Ha.”
+
+**Bond rank 4**
+
+- *Pixis Ol sits down for the first time, and says it plainly.* “The letter is for my sister. It says I'll be home for the harvest.”
+- “I'm the fastest there is. I still couldn't outrun the one thing that mattered.”
+
+**Bond rank 5**
+
+- *Pixis Ol presses the letter into your hand, then shakes your wrist.* “If you get out before me, find someone to read this. Even a pigeon will do.”
+- “And take my edge. A courier hits exactly what they're aimed at. Aim well.”
+
+**Idle lines** (after the bond is full)
+
+- “Go on. The wall won't beat itself.”
+- *Pixis Ol grins.* “Race you to the door. I'll lose on purpose. Probably.”
+- “Did I tell you about the Nine Skies? ...Later. Always later.”
+
+### Labryn
+
+Personality in a negotiation: proud. Perk: WARD.
+
+**Bond rank 1**
+
+- *Labryn paces the room, counting steps under their breath.* “Fifty-one paces to the door. Yesterday, fifty. This place cheats.”
+- “I lost today to a boss who walks through walls. I build walls. Draw conclusions.”
+
+**Bond rank 2**
+
+- *Labryn winds a ball of red thread, tight and perfect.* “I was a builder. The finest. Kings paid in cities for one corridor of mine.”
+- “Ask what I built. No. Don't. Not yet.”
+
+**Bond rank 3**
+
+- *Labryn taps the wall and frowns at the echo.* “Something's off. The rooms here are never the same size twice. A bad builder's sin.”
+- “Except no builder did it. It's a mood. The Host is bored, and the walls know it.”
+
+**Bond rank 4**
+
+- *Labryn lets the thread fall slack.* “My greatest work was a maze with one exit and no mercy. A king ordered it.”
+- “What it held was the king's own child. I never asked. That is my flaw.”
+- “Pixis Ol says I should ask more questions. Pixis Ol is irritatingly right.”
+
+**Bond rank 5**
+
+- *Labryn sets the red thread in your palm and closes your fingers over it.* “Take it. Walls are for keeping people safe. Not for keeping them in.”
+- “My craft is yours now. Stand behind it. And ask me anything. I'll answer this time.”
+
+**Idle lines** (after the bond is full)
+
+- “Mind the third step. I did not build it, and it shows.”
+- *Labryn counts under their breath.* “Fifty-two paces today. Progress.”
+- “Come back with questions. I have answers now.”
+
+### Meduhag
+
+Personality in a negotiation: lonely. Perk: ZONE.
+
+**Bond rank 1**
+
+- *Meduhag stirs a pot that wasn't there a minute ago, and does not look up.* “Sit down, you're thin. I fought something with four arms today. It left hungry.”
+- “Eat. Don't argue. The broth is the only honest thing in this room.”
+
+**Bond rank 2**
+
+- *Meduhag adjusts a heavy veil that has seen better decades.* “Don't stare, pup. Not for modesty. Where I'm from, looking was dangerous.”
+- “Ha. You blinked and lived. Most do. It's a nice change.”
+
+**Bond rank 3**
+
+- *Meduhag taps the rim of the pot, a slow, hollow ring.* “One day the sea went quiet, and a red light asked if I was lonely.”
+- “I said no. He laughed. Nobody had lied that badly in front of him before.”
+
+**Bond rank 4**
+
+- *Meduhag's voice goes small.* “Forty years on that cliff. Not one visitor stayed past the first look.”
+- “Here, everyone looks. Everyone stays for dinner. It's the cruelest kindness he's done me.”
+
+**Bond rank 5**
+
+- *Meduhag lifts the veil and meets your eyes, steady, trembling.* “There. Still a person, and you're not stone. Look at that.”
+- “Take my sight, pup. Hold your gaze steady and the whole world slows down.”
+
+**Idle lines** (after the bond is full)
+
+- “Eat something before you go.”
+- *Meduhag stirs the pot.* “Mind the broth. It bites.”
+- “Come back soon. I'll keep the pot warm.”
+
+### Cojoined
+
+Personality in a negotiation: grieving. Perk: HP.
+
+**Bond rank 1**
+
+- *Cojoined arrives mid-argument, one voice bright, the other flat.* “Roll up, roll up! Today's tragedy: a pit of spikes!”
+- *The second voice, quieter:* “We died in the fifth act. Sit, stranger. We're nearly finished.”
+
+**Bond rank 2**
+
+- *Cojoined turns a worn ticket stub over. Only one voice speaks.* “Born joined, billed as a wonder. Two hearts, one pair of shoes, a thousand stares.”
+- “We were very good at being looked at. Not at being known.”
+
+**Bond rank 3**
+
+- *The second voice speaks for the first time, so softly it is almost missed.* “We were in surgery when the red light came. We were not asleep.”
+- “Something's off. This dungeon is warm. Operating rooms are not.”
+
+**Bond rank 4**
+
+- *Both voices go quiet, then speak together, slightly out of time.* “The doctor promised we would be two. Then one of us was not there.”
+- “Here, we are whole again. That is why we have never asked to leave.”
+
+**Bond rank 5**
+
+- *Cojoined bows, two bows, a little out of sync.* “If there is a door, walk through it for us. Live for two.”
+- “Take our heart. Both. It does not break easily. We have had practice.”
+
+**Idle lines** (after the bond is full)
+
+- “Roll up, roll up. Nothing to see. Everything, actually.”
+- *The second voice, quietly:* “Come back for the second act.”
+- “We are happy here. Mostly.”
+
+### Placeholder scenes (any boss without its own writing)
+
+Used for boss 5 and up until you write them. `{name}` becomes the boss's name.
+
+**Rank 1**
+
+- *{name} looks up as you come near.* “You again. I watched your last fight from the back.”
+- “I have fights of my own, you know. Nobody sees them.”
+
+**Rank 2**
+
+- *{name} turns a worn ring over and over.* “It spins the same way every time. I know that rhythm.”
+- “I've stood where you stand. More than once.”
+
+**Rank 3**
+
+- *{name} says it quietly.* “I die too. Out there, in a ring like yours.”
+- “Then I wake up here, and it starts again.”
+
+**Rank 4**
+
+- *{name} glances at the walls.* “Something's off about this place. Every time I wake, one more thing is wrong.”
+- “Do you ever notice it? The way it moves when you aren't looking?”
+
+**Rank 5**
+
+- *{name} finally meets your eyes.* “I don't think we were meant to do this alone.”
+- “Take this. It might help, one more time.”
+
+**Idle**
+
+- *{name} nods at you.* “Go on. The door is waiting.”
+- “Not much left to say today.”
+- *{name} turns the ring over once more.* “Good luck.”
+
+## 4. Negotiation
+
+**What you can ask first** (not scored):
+
+- “Who are you?”
+- “What happened to you?”
+- “Watch him.”
+
+**Questions** (3 are asked per talk; each has a warm, firm and playful answer):
+
+**“Why did you come back?”**
+
+- Warm: “Because I wanted to see you again.”
+- Firm: “Because I'm not done with you.”
+- Playful: “I was in the neighborhood.”
+
+**“What do you want from me?”**
+
+- Warm: “Just to talk.”
+- Firm: “For you to step aside.”
+- Playful: “A good story to tell later.”
+
+**“Why would you stay?”**
+
+- Warm: “I'm not going anywhere.”
+- Firm: “I finish what I start.”
+- Playful: “The view is nice.”
+
+**“Aren't you afraid of me?”**
+
+- Warm: “Not really. You seem like you could use a friend.”
+- Firm: “No. Come at me.”
+- Playful: “A little. Mostly I'm bored.”
+
+**“Do you even know why you're here?”**
+
+- Warm: “To make sure you're alright.”
+- Firm: “To win.”
+- Playful: “Honestly? Mostly curiosity.”
+
+**“What would you do if I let you go?”**
+
+- Warm: “Come back and check on you.”
+- Firm: “Keep moving forward.”
+- Playful: “Take a nap, probably.”
+
+**“Is this a game to you?”**
+
+- Warm: “No. I just don't want to see you hurt.”
+- Firm: “No. It's a fight I mean to win.”
+- Playful: “Maybe a little. Does that bother you?”
+
+**“Say something that matters.”**
+
+- Warm: “I'm glad I met you.”
+- Firm: “I won't back down.”
+- Playful: “You have great taste in dungeons.”
+
+### Personality: Lonely
+
+Best tone: warm. Next: playful. Worst: firm. First appears in fight 1 (unless a boss is fixed to it).
+
+**Clues** (the answer to your first question gets vaguer the deeper the run goes)
+
+*Who are you?*
+
+- Clear (early fights): “I'm the one who stays. Everyone else leaves. I just want someone to stay.”
+- Vague: “Someone who has been here a long time. Alone, mostly.”
+- Cryptic (later fights): “...Does it matter? Nobody asks twice.”
+
+*What happened to you?*
+
+- Clear (early fights): “Everyone I knew walked away. Now it's quiet, and I hate the quiet.”
+- Vague: “A lot of doors closed. I stopped counting.”
+- Cryptic (later fights): “Things change. People go. That's all.”
+
+*Watch him.*
+
+- Clear (early fights): *He keeps glancing at the door you came through, as if afraid you'll leave.*
+- Vague: *He watches the exits more than he watches you.*
+- Cryptic (later fights): *He doesn't meet your eyes. He doesn't look away either.*
+
+**When you answer well**
+
+- *His eyes soften.* “Fine.”
+- *He lowers his head.* “...Hm. Thank you.”
+- *A breath leaves him, slow.* “Stay a little longer.”
+
+**When you answer so-so**
+
+- *He tilts his head, unsure.* “Hm.”
+- *A small, tired smile.* “That's... something.”
+- *He glances away.* “Maybe.”
+
+**When you answer badly**
+
+- *His jaw tightens.* “Everyone says that.”
+- *He turns his back.* “Then leave.”
+- *The room feels colder.* “I see.”
+
+**Ending the talk**
+
+- All right (he leaves): *His shoulders drop.* “Alright. You can go. I'll remember you.”
+- Some right (the fight goes on): *He shakes his head.* “Not enough. Not yet.”
+- None right (you take damage): *His eyes go dark.* “Then go. Everyone does.”
+
+### Personality: Proud
+
+Best tone: firm. Next: warm. Worst: playful. First appears in fight 1 (unless a boss is fixed to it).
+
+**Clues** (the answer to your first question gets vaguer the deeper the run goes)
+
+*Who are you?*
+
+- Clear (early fights): “I am the one nobody has beaten. I will hear nothing from the weak.”
+- Vague: “A boss. The best this place has. Remember that.”
+- Cryptic (later fights): “You know who I am. Everyone should.”
+
+*What happened to you?*
+
+- Clear (early fights): “I earned my place. I answer to no one, and I respect only strength.”
+- Vague: “I built all of this. Nobody helped.”
+- Cryptic (later fights): “A long climb. Not that you'd understand.”
+
+*Watch him.*
+
+- Clear (early fights): *He stands tall, chin raised, waiting to see if you'll flinch.*
+- Vague: *His shoulders are squared, as if he expects a challenge.*
+- Cryptic (later fights): *He stands very still. It's hard to tell what he's waiting for.*
+
+**When you answer well**
+
+- *He straightens, almost smiling.* “Good. Now we're talking.”
+- *A slow nod.* “At least you're not afraid.”
+- *His eyes flash with approval.* “Bold. I like that.”
+
+**When you answer so-so**
+
+- *He raises an eyebrow.* “Hm. Polite.”
+- *He crosses his arms.* “That's not an answer.”
+- *He shrugs, unimpressed.* “Soft.”
+
+**When you answer badly**
+
+- *He scoffs.* “Don't waste my time.”
+- *His voice drops.* “Are you laughing at me?”
+- *A cold stare.* “Get out of my sight.”
+
+**Ending the talk**
+
+- All right (he leaves): *He steps back and bows his head.* “You've earned this. Go.”
+- Some right (the fight goes on): *He lifts his chin.* “Not good enough. Fight me.”
+- None right (you take damage): *His voice turns to ice.* “You mock me. Enough.”
+
+### Personality: Restless
+
+Best tone: playful. Next: firm. Worst: warm. First appears in fight 3 (unless a boss is fixed to it).
+
+**Clues** (the answer to your first question gets vaguer the deeper the run goes)
+
+*Who are you?*
+
+- Clear (early fights): “Someone who has been waiting for anything interesting to happen. Entertain me.”
+- Vague: “Just a boss. A bored one. Try to keep up.”
+- Cryptic (later fights): “...Who I am is the least interesting thing about me.”
+
+*What happened to you?*
+
+- Clear (early fights): “Nothing. That's the problem. Nothing ever happens in here.”
+- Vague: “Same walls, same fights. I lost count of the days.”
+- Cryptic (later fights): “Time passes. Mostly slowly.”
+
+*Watch him.*
+
+- Clear (early fights): *He drums his fingers on his arm and glances around for something to do.*
+- Vague: *He's pacing, never quite still.*
+- Cryptic (later fights): *He keeps shifting his weight, and his eyes never settle.*
+
+**When you answer well**
+
+- *He grins.* “Ha! Now that's more like it.”
+- *A short laugh escapes him.* “You're funny. Keep going.”
+- *His eyes light up.* “Finally, something new.”
+
+**When you answer so-so**
+
+- *He cocks his head.* “Direct. I'll allow it.”
+- *He nods, half interested.* “Not bad.”
+- *A flicker of interest.* “Go on.”
+
+**When you answer badly**
+
+- *He sighs.* “Please. Spare me.”
+- *He rolls his eyes.* “Boring.”
+- *He looks at the ceiling.* “Are we done yet?”
+
+**Ending the talk**
+
+- All right (he leaves): *He laughs and waves a hand.* “Alright, you win. That was fun. Go on.”
+- Some right (the fight goes on): *He yawns.* “Entertaining, but not enough.”
+- None right (you take damage): *He turns away.* “You're dull. Back to work.”
+
+### Personality: Grieving
+
+Best tone: warm. Next: firm. Worst: playful. First appears in fight 4 (unless a boss is fixed to it).
+
+**Clues** (the answer to your first question gets vaguer the deeper the run goes)
+
+*Who are you?*
+
+- Clear (early fights): “Someone who lost everything. I don't have the strength for cruelty.”
+- Vague: “A tired old thing. I've had enough of loss.”
+- Cryptic (later fights): “...Just a shadow of someone.”
+
+*What happened to you?*
+
+- Clear (early fights): “I lost them, all of them. The silence afterwards was the worst of it.”
+- Vague: “There was a before. It's gone now.”
+- Cryptic (later fights): “It's an old story. Not one for telling.”
+
+*Watch him.*
+
+- Clear (early fights): *His hands tremble, and he can't look at the empty space beside him.*
+- Vague: *His eyes are red-rimmed, fixed on something far away.*
+- Cryptic (later fights): *He's quiet, and he stands as if bracing against a wind.*
+
+**When you answer well**
+
+- *His voice breaks.* “...Thank you for that.”
+- *He wipes his eyes.* “You're kinder than you look.”
+- *A shaky breath.* “That... helps.”
+
+**When you answer so-so**
+
+- *He nods slowly.* “At least you're honest.”
+- *A weary look.* “Steady. I suppose I need that.”
+- *He lowers his gaze.* “Hm. Fair.”
+
+**When you answer badly**
+
+- *His face crumples.* “How can you joke?”
+- *He goes very still.* “That's not funny.”
+- *A hurt look.* “Don't.”
+
+**Ending the talk**
+
+- All right (he leaves): *He lowers his arms.* “...Go. Take care of yourself.”
+- Some right (the fight goes on): *He shakes his head.* “I can't. Not yet.”
+- None right (you take damage): *His grief turns to anger.* “You don't understand. Get out.”
+
+## 5. Tutorial and on-screen messages
+
+**Tutorial hint boxes**
+
+- **Attack**: Press A while the needle is inside the zone. A hit hurts the boss.
+- **Defend**: Press S the same way. Miss it and you get hurt.
+- **Something's off**: The boss can flip a ring's spin. Watch the needle, then hit it.
+- **Something's off**: He can also swap the rings around. A ring keeps its key: Attack is still A.
+- **Focus**: Press D. Three hits fill the bar.
+- **Focus full**: A: big damage     S: shield     D: heal
+- **Negotiate**: Fill the bar again, then press Space to talk. In a real fight he must be under 30% health first.
+- **Negotiate**: Ask about him first, then answer three questions. All right: he leaves. None right: it hurts.
+- **Something's off**: The boss fires a special. Press the keys shown, in order.
+- **Boss down**: Beat a boss to pick an upgrade. It lasts the whole run.
+- **That's it**: There is no last fight. Go as far as you can. Die, and the boss remembers how.
+
+**Banners and messages in fights**
+
+- Fight N (start of each fight)
+- The boss remembers: special / defend / your talk (start of a run)
+- He's wavering (the boss reaches 30% health)
+- Opponent left (a negotiation succeeds)
+- Refused (some answers right)
+- You died. You reached fight N. The boss remembers: ... Next run: +N max hp
+
+**Hub**
+
+- Between runs (panel title). Talk / Come back after the next run / Bond complete
+- Start a run (button). Ready? (when the button is selected). Run N
+- Bond grew. Perk unlocked: (perk name and what it does)
